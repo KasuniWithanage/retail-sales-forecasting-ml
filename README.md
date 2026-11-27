@@ -17,6 +17,35 @@ Files: train.csv, features.csv, stores.csv, test.csv
 The historical training dataset contains 421,570 observations
 from 45 stores, covering February 2010 to October 2012.
 
+### Dataset Download and Setup
+
+The datasets are available from the [Walmart Recruiting - Store Sales Forecasting competition on Kaggle](https://www.kaggle.com/competitions/walmart-recruiting-store-sales-forecasting/data).
+
+To prepare the project:
+
+1. Visit the Kaggle competition data page and sign in if required.
+2. Review and accept the applicable competition rules and data terms.
+3. Download the dataset files.
+4. Extract the CSV files into the project's `data/` directory.
+
+Expected folder structure:
+
+```text
+retail-sales-forecasting-ml/
+├── data/
+│   ├── train.csv
+│   ├── features.csv
+│   ├── stores.csv
+│   └── test.csv
+├── notebooks/
+├── reports/
+└── requirements.txt
+```
+
+**Note:** The original datasets are intentionally excluded from Git tracking. The reported model evaluation uses a chronological holdout from `train.csv`, not the competition's `test.csv`.
+
+Run the notebook from the `notebooks/` directory so that its relative project paths resolve correctly.
+
 ## Methodology
 
 1. Data loading, validation, and merging
