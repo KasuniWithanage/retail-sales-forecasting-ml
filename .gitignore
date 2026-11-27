@@ -32,3 +32,7 @@ Thumbs.db
 # Project datasets and trained models
 data/*.csv
 models/*.joblib
+
+# Jupyter notebook backup files
+*_before_restore.ipynb
+*.backup.ipynb
