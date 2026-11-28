@@ -127,6 +127,46 @@ but contributed 45.41% of total squared error.
 
 ![Permutation Importance](reports/figures/random_forest_permutation_importance.png)
 
+## Business Insights and Practical Implications
+
+The final Random Forest model achieved a **22.28% reduction in Weighted Mean Absolute Error (WMAE)** compared with the naive baseline on the held-out test period.
+
+This result suggests that machine learning can improve short-term weekly retail sales forecasting using historical store-department sales patterns.
+
+### 1. Inventory Planning
+
+More accurate weekly sales forecasts could help retailers estimate future product demand and make better inventory replenishment decisions.
+
+This may help reduce the risk of stock shortages and excessive inventory, although these operational benefits have not been directly measured in this project.
+
+### 2. Holiday and Seasonal Planning
+
+The Random Forest model improved prediction accuracy over the baseline for both holiday and non-holiday observations.
+
+These improvements suggest potential value for planning inventory and staffing around periods of changing customer demand.
+
+### 3. Importance of Historical Sales
+
+Previous-week sales contributed approximately **61.56%** of the Random Forest model's aggregated feature importance.
+
+This indicates that recent historical sales patterns were especially useful for predictions in this model.
+
+Feature importance reflects the model's predictive behavior and should not be interpreted as proof of causation.
+
+### 4. High-Sales Forecasting Challenges
+
+Observations with weekly sales above 60,000 represented approximately **5.24%** of the test data but contributed **45.41%** of total squared prediction error.
+
+This indicates that exceptional high-sales observations remain challenging to predict accurately.
+
+Future improvements could investigate additional seasonal features, alternative regression models, and strategies for handling unusual demand patterns.
+
+### Business Conclusion
+
+The results demonstrate that a time-aware machine learning approach can outperform a simple forecasting baseline on historical retail sales data.
+
+The model could support short-term retail planning, but its operational value would require further validation using real business outcomes and more recent data.
+
 ## Limitations
 
 - Sequential one-week-ahead forecasting is assumed.
